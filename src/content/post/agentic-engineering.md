@@ -39,7 +39,7 @@ It was two tweets from Karpathy at the end of 2025 ([one](https://x.com/karpathy
 
 The new world was landing to stay, warts and all.
 
-# Light
+# Lights
 
 ## An attempt at praising the verb to delegate
 

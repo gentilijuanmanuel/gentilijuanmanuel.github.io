@@ -39,7 +39,7 @@ Fueron dos tweets de Karpathy a finales de 2025 ([uno](https://x.com/karpathy/st
 
 El nuevo mundo atterrizaba para quedarse, con sus bemoles.
 
-# Luz
+# Luces
 
 ## Intento de elogio del verbo delegar
 
