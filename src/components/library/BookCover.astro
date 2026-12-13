@@ -13,7 +13,7 @@ const { book, class: className = "", loading = "lazy" } = Astro.props;
 {
 	book.cover ? (
 		<img
-			class:list={["block aspect-[2/3] h-auto w-full object-cover", className]}
+			class:list={["block h-auto w-full object-cover", className]}
 			src={book.cover.src}
 			width={book.cover.width}
 			height={book.cover.height}
@@ -25,7 +25,7 @@ const { book, class: className = "", loading = "lazy" } = Astro.props;
 		// No usable cover: a plain cloth binding with the title stamped on it.
 		// The wrapper is a size container, so the lettering scales with the cover.
 		<div
-			class:list={["aspect-[2/3] w-full overflow-hidden [container-type:inline-size]", className]}
+			class:list={["w-full overflow-hidden [aspect-ratio:2/3] [container-type:inline-size]", className]}
 			style={`background-color:${book.spine.color};color:${book.spine.ink}`}
 			aria-hidden="true"
 		>
