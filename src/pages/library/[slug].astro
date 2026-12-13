@@ -31,6 +31,9 @@ const meta = {
 const showingAll = book.highlights.length === book.highlightCount;
 
 const depth = Math.min(46, Math.max(18, Math.round(12 + Math.sqrt(book.highlightCount) * 2.4)));
+
+// The boards take the cover's own proportions, so no cover is cropped to fit.
+const aspect = book.cover ? `${book.cover.width} / ${book.cover.height}` : "2 / 3";
 ---
 
 <PageLayout meta={meta} wide>
@@ -45,7 +48,7 @@ const depth = Math.min(46, Math.max(18, Math.round(12 + Math.sqrt(book.highlight
 			<div class="md:sticky md:top-28">
 				<div
 					class="book3d mx-auto w-44 md:w-full"
-					style={`--depth:${depth}px;--spine:${book.spine.color};view-transition-name:book-${book.slug}`}
+					style={`--depth:${depth}px;--aspect:${aspect};--spine:${book.spine.color};view-transition-name:book-${book.slug}`}
 				>
 					<div class="book3d-body">
 						<div class="book3d-back" aria-hidden="true"></div>
@@ -205,7 +208,7 @@ const depth = Math.min(46, Math.max(18, Math.round(12 + Math.sqrt(book.highlight
 
 	.book3d-body {
 		position: relative;
-		aspect-ratio: 2 / 3;
+		aspect-ratio: var(--aspect);
 		transform-style: preserve-3d;
 		transform: rotateY(-26deg);
 		transition: transform 0.9s cubic-bezier(0.2, 0.8, 0.2, 1);
