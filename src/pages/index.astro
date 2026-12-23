@@ -17,26 +17,23 @@ const allPostsByDate = sortMDByDate(englishPosts).slice(0, MAX_POSTS);
 
 <PageLayout meta={{ title: "Home" }}>
 	<section class="relative">
-		<h1 class="sr-only">{siteConfig.title}</h1>
-		<p
+		<h1
 			class="reveal font-serif text-[2.6rem] font-light leading-[1.05] tracking-tight text-ink sm:text-6xl"
 			style="--i:1"
 		>
-			A human who writes in <span
-				class="font-typewriter text-[0.86em] font-normal tracking-tight text-accent">natural</span
-			>
-			and <span class="glitch font-mono text-[0.78em] font-normal tracking-tighter"
-				>programming</span
-			>
-			languages<span class="caret" aria-hidden="true"></span>
-		</p>
+			{siteConfig.author}
+		</h1>
 
 		<div
 			class="reveal mt-10 max-w-xl space-y-4 text-lg leading-relaxed text-ink-soft"
 			style="--i:2"
 		>
 			<p>
-				Currently living in Argentina and working as an iOS/watchOS engineer at
+				I live somewhere between software and books, writing in both natural and programming
+				languages.
+			</p>
+			<p>
+				Based in Argentina, I work as an iOS/watchOS engineer at
 				<a
 					class="ink-link text-ink"
 					href={WORK_LINKS.runna}
@@ -51,8 +48,8 @@ const allPostsByDate = sortMDByDate(englishPosts).slice(0, MAX_POSTS);
 				>).
 			</p>
 			<p>
-				This is my little corner of the internet. My tiny garden. I write about whatever inspires or
-				interests me, usually in the form of blog posts.
+				This is where I write about whatever inspires or interests me, usually in the form of blog
+				posts.
 			</p>
 		</div>
 

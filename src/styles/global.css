@@ -313,11 +313,6 @@
 		animation: rise 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) both;
 		animation-delay: calc(var(--i, 0) * 70ms + 60ms);
 	}
-
-	/* Chromatic split on hover, night mode only. */
-	:root.dark .glitch:hover {
-		animation: glitch 0.6s steps(2) 1;
-	}
 }
 
 @tailwind utilities;
@@ -343,21 +338,6 @@
 		opacity: 1;
 		transform: none;
 		filter: none;
-	}
-}
-
-@keyframes glitch {
-	0% {
-		text-shadow: 2px 0 rgb(99 211 228 / 0.8), -2px 0 rgb(255 95 150 / 0.7);
-	}
-	25% {
-		text-shadow: -2px 0 rgb(99 211 228 / 0.8), 2px 0 rgb(255 95 150 / 0.7);
-	}
-	50% {
-		text-shadow: 1px 1px rgb(99 211 228 / 0.8), -1px -1px rgb(255 95 150 / 0.7);
-	}
-	100% {
-		text-shadow: none;
 	}
 }
 
